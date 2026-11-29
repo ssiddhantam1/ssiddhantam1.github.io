@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swetha Siddhantam | AI Engineer</title>
+<meta name="description" content="Portfolio of Swetha Siddhantam, an AI Engineer building AI agents, RAG assistants and LLM evaluation tools.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%237c5cff'/><text x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='white'>SS</text></svg>">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header>
+  <a class="logo" href="#top">SS<span>.</span></a>
+  <nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="hero-text">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Swetha<br><span class="grad">Siddhantam</span></h1>
+      <p class="role">AI Engineer who builds <span id="typed">AI agents</span><span class="caret" aria-hidden="true"></span></p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn" href="mailto:swethasiddhantam@gmail.com">Email me</a>
+      </div>
+    </div>
+    <div class="chat" aria-label="Quick questions about me">
+      <div class="chat-top"><i></i><i></i><i></i><b>ask-swetha</b></div>
+      <p class="answer" id="answer" aria-live="polite">Pick a question below and I'll answer.</p>
+      <div class="chips">
+        <button data-a="I build AI agents, RAG assistants and LLM evaluation tools in Python and Dataiku, for business stakeholders in pharmaceutical commercial analytics.">What do you do?</button>
+        <button data-a="A RAG assistant for 1,000+ sales reps and managers that answers incentive compensation questions with source citations.">What have you shipped?</button>
+        <button data-a="Hybrid retrieval (BM25 + vector search), cross-encoder reranking, text-to-SQL, LangGraph and LLM evaluation.">Favorite tools?</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats reveal" aria-label="Highlights">
+    <div><strong data-count="3">3</strong><em>+</em><span>years of experience</span></div>
+    <div><strong data-count="1000">1,000</strong><em>+</em><span>sales users served by a RAG assistant</span></div>
+    <div><strong data-count="4">4</strong><em>M+</em><span>medical claims transformed</span></div>
+    <div><strong data-count="28">28</strong><em>%</em><span>lift in HCP engagement surfaced</span></div>
+  </section>
+
+  <section id="projects">
+    <h2 class="reveal">Projects</h2>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="art" aria-hidden="true">🔎</div>
+        <h3>FilingLens</h3>
+        <p class="sub">Research assistant over public-company filings</p>
+        <p>A RAG application that traces claims to their source. A LangGraph agent routes questions to uploaded filings, SEC financial data or web search, then checks citations and figures against the evidence. Includes a 30-question evaluation harness and CI with end-to-end tests.</p>
+        <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>ChromaDB</li><li>PostgreSQL</li><li>DuckDB</li><li>React</li><li>Docker</li></ul>
+        <a class="more" href="https://github.com/ssiddhantam1/filinglens">View on GitHub →</a>
+      </article>
+      <article class="card reveal">
+        <div class="art two" aria-hidden="true">🛡️</div>
+        <h3>PII Unmasking Proxy</h3>
+        <p class="sub">Prototype</p>
+        <p>FastAPI middleware that replaces Social Security and credit card numbers with random per-request tokens before text reaches a language model, then restores them in the reply. Adds a hash-chained audit log that records no raw values.</p>
+        <ul class="tags"><li>Python</li><li>FastAPI</li><li>pytest</li></ul>
+        <a class="more" href="https://github.com/ssiddhantam1/pii-unmask-proxy">View on GitHub →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2 class="reveal">Experience</h2>
+    <ol class="timeline">
+      <li class="reveal"><time>Jun 2024 - Present</time><h3>AI Engineer</h3><p class="sub">Novo Nordisk (Elementary Minds, Kelly Services, KGS)</p><ul>
+        <li>Launched a RAG-based GenAI assistant for 1,000+ sales reps and managers, answering incentive compensation questions with source citations</li>
+        <li>Engineered retrieval that routes queries to hybrid search with reranking or a text-to-SQL pipeline</li>
+        <li>Built an AI copilot agent in Microsoft Copilot Studio and a custom LLM evaluation tool to assess its quality</li>
+        <li>Architected ETL/ELT pipelines in Dataiku and Snowflake over 4M+ medical claims</li>
+        <li>Delivered monthly Tableau dashboards that surfaced a 28% lift in HCP user engagement</li></ul></li>
+      <li class="reveal"><time>Dec 2023 - May 2024</time><h3>Graduate Research Assistant</h3><p class="sub">Georgia State University</p><ul>
+        <li>Built Sikuli automation scripts to monitor fraud-check activity across 50+ Telegram channels</li>
+        <li>Developed weekly Tableau dashboards that surfaced high-risk indicators and attack patterns</li></ul></li>
+      <li class="reveal"><time>Jun 2021 - Aug 2022</time><h3>Associate Data Analyst</h3><p class="sub">PwC</p><ul>
+        <li>Supported Azure Data Factory pipeline enhancements and tracked tasks in Azure Boards</li>
+        <li>Prepared client-facing datasets with Azure SQL Database and automated data preparation in Python</li></ul></li>
+    </ol>
+  </section>
+
+  <section id="skills">
+    <h2 class="reveal">Skills</h2>
+    <div class="skill-grid">
+      <div class="reveal"><h3>Generative AI</h3><ul class="tags"><li>LLMs</li><li>RAG</li><li>LLM Agents</li><li>LLM Evaluation</li><li>Prompt Engineering</li><li>LangGraph</li><li>ChromaDB</li></ul></div>
+      <div class="reveal"><h3>Programming</h3><ul class="tags"><li>Python</li><li>SQL</li><li>FastAPI</li><li>Flask</li><li>REST APIs</li></ul></div>
+      <div class="reveal"><h3>Data</h3><ul class="tags"><li>Dataiku</li><li>Snowflake</li><li>PostgreSQL</li><li>DuckDB</li><li>Azure Data Factory</li><li>Tableau</li></ul></div>
+      <div class="reveal"><h3>Tools and DevOps</h3><ul class="tags"><li>Microsoft Copilot Studio</li><li>Docker</li><li>GitHub Actions</li><li>Azure DevOps</li><li>pytest</li><li>Git</li></ul></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="reveal">Education</h2>
+    <div class="skill-grid">
+      <div class="reveal"><h3>M.S. in Data Science &amp; Analytics</h3><p>Georgia State University</p><p class="sub">Aug 2022 - May 2024</p></div>
+      <div class="reveal"><h3>B.Tech. in Electronics &amp; Communication Engineering</h3><p>Jawaharlal Nehru Technological University Hyderabad</p><p class="sub">Aug 2016 - Nov 2020</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact reveal">
+    <h2>Let's build something <span class="grad">together</span></h2>
+    <div class="buttons">
+      <a class="btn primary" href="mailto:swethasiddhantam@gmail.com">Email</a>
+      <a class="btn" href="https://www.linkedin.com/in/swethasiddhantam">LinkedIn</a>
+      <a class="btn" href="https://github.com/ssiddhantam1">GitHub</a>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Swetha Siddhantam</footer>
+<script src="script.js"></script>
+</body>
+</html>
